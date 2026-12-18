@@ -1,0 +1,20 @@
+{
+  "name": "pysigscan",
+  "package": "libsigscan-python",
+  "version": "1.0.0",
+  "title": "مكتبة pysigscan للغة APL",
+  "description": "مكتبة pysigscan للغة APL. كلمات عربية للغة APL تلف حزمة pysigscan.",
+  "entry": "pysigscan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libsigscan-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysigscan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysigscan"
+}
